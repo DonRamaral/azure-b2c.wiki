@@ -1,5 +1,3 @@
-# Configure Local Account Sign In
-
 ## Summary
 
 Previously we registered two application on Azure AD B2C that are *IdentityExperienceFramework* and *ProxyIdentityExperienceFramework* now we need its *Application (client) ID* to configure the local sign in.
